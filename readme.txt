@@ -1,19 +1,4 @@
 # Project: PumpFlow – Submersible Pump Dealer Management System
-
-Act as a senior full-stack software engineer, SaaS product architect, UI/UX designer, and database engineer.
-
-I want to build a complete, production-ready, responsive web application for a submersible pump dealership based in Solapur, Maharashtra, India.
-
-The application should be similar in functionality and quality to a professional inventory and quotation management system like Ashok Vidyut, but customized for a submersible pump dealer.
-
-The software must work seamlessly on:
-- Mobile phones (Android and iPhone)
-- Tablets
-- Laptops
-- Desktop computers
-
-The application should be installable as a PWA so the dealer can access it like a mobile app.
-
 ## 1. Technology Stack
 
 Use a modern, maintainable, and deployment-friendly architecture.
